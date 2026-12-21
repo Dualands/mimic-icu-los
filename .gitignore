@@ -10,3 +10,7 @@ CLAUDE.md
 HANDOFF.md
 PROGRESS.md
 setup.command
+
+# Feature tables built from MIMIC (patient-level rows)
+features*.csv
+*.parquet

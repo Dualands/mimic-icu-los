@@ -1,0 +1,34 @@
+{
+  "n_stays": 117,
+  "n_patients": 88,
+  "n_train_stays": 86,
+  "n_test_stays": 31,
+  "outcome_rate_train": 0.5,
+  "outcome_rate_test": 0.387,
+  "gradient_check_max_abs_diff": 5.920991544283716e-10,
+  "scratch_iterations": 2394,
+  "test_auroc": {
+    "scratch": 0.531,
+    "sklearn": 0.531
+  },
+  "test_brier": {
+    "scratch": 0.276,
+    "sklearn": 0.276,
+    "predict_base_rate": 0.25
+  },
+  "max_abs_prob_diff_scratch_vs_sklearn": 3.3476412432897895e-05,
+  "cv_auroc_10x5fold": {
+    "scratch": {
+      "mean": 0.605,
+      "sd": 0.113,
+      "min": 0.25,
+      "max": 0.811
+    },
+    "sklearn": {
+      "mean": 0.605,
+      "sd": 0.113,
+      "min": 0.25,
+      "max": 0.811
+    }
+  }
+}

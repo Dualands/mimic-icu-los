@@ -1,0 +1,10 @@
+feature,scratch,sklearn,odds_ratio_per_1sd
+intercept,0.0913,0.0913,1.0956
+age,0.1852,0.1852,1.2034
+heart_rate_mean,0.5434,0.5434,1.7219
+resp_rate_mean,0.0664,0.0664,1.0686
+spo2_min,0.2782,0.2782,1.3208
+map_mean,-0.0795,-0.0795,0.9236
+temp_max_c,0.4552,0.4552,1.5765
+creatinine_max,0.1173,0.1173,1.1245
+wbc_max,0.8596,0.8597,2.3622

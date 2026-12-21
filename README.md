@@ -63,6 +63,9 @@ Death during the ICU stay = `deathtime` in [`intime`, min(`outtime + 6h`, next I
 - Few, crude features (no GCS, ventilation, vasopressors, diagnoses); median imputation without missingness indicators.
 - Bootstrap resamples predictions without refitting, so CIs are, if anything, too narrow.
 
+## Logistic regression from scratch
+[`logreg_from_scratch/`](logreg_from_scratch/) has a NumPy-only logistic regression (sigmoid, cross-entropy, gradient descent, L2, gradient check), checked against scikit-learn on the same 117-stay cohort: coefficients match to 3 decimal places. [`explainer.md`](logreg_from_scratch/explainer.md) links every line to the maths.
+
 ## How to run
 1. Get the **MIMIC-IV Clinical Database Demo v2.2** from PhysioNet and unzip it into `mimic-iv-clinical-database-demo-2.2/` in this folder.
 2. `pip install -r requirements.txt`
