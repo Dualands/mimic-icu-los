@@ -1,0 +1,12 @@
+mimic-iv-clinical-database-demo-2.2/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+claude_run.log
+
+# Personal / working notes: kept locally, not published
+CLAUDE.md
+HANDOFF.md
+PROGRESS.md
+setup.command
